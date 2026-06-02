@@ -1,16 +1,187 @@
-# React + Vite
+# Tropical Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive ReactJS dashboard application built as part of the NxtWave React Assessment.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The Tropical Dashboard allows users to explore destinations fetched dynamically from an API, search destinations, view featured locations, explore student discounts, and submit booking requests through an interactive form.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+### Header & Navigation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Home
+* About
+* Schedule
+* Membership
+* Pricing
+* Explore CTA Button
+
+### Featured Section
+
+* Featured Destination Banner
+* Description Section
+* "See More" CTA Button
+
+### Dynamic Destinations
+
+* Fetches destination data from API
+* Displays:
+
+  * Image
+  * Name
+  * Location
+  * Rating
+  * Badge/Tag
+* Dynamic search functionality
+* Displays "No such destination" when no matching destination is found
+
+### Promotions & Discounts
+
+* Student Discount Section
+* Booking Offer CTA Button
+
+### Booking Form
+
+* Name
+* Email
+* Date
+* Destination
+* Mock Booking Submission
+
+### Additional Enhancements
+
+* Loading State
+* Error Handling
+* Statistics Section
+* Success Booking Message
+* Responsive Design
+* Hover Effects & Modern UI
+
+---
+
+## Technologies Used
+
+* ReactJS
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+* React Hooks
+
+  * useState
+  * useEffect
+* Fetch API
+* Vite
+
+---
+
+## Project Structure
+
+src
+
+├── components
+
+│ ├── Navbar.jsx
+
+│ ├── Hero.jsx
+
+│ ├── Featured.jsx
+
+│ ├── DestinationList.jsx
+
+│ ├── DestinationCard.jsx
+
+│ ├── SearchBar.jsx
+
+│ ├── Stats.jsx
+
+│ ├── Discount.jsx
+
+│ ├── BookingForm.jsx
+
+│ └── Footer.jsx
+
+│
+
+├── App.jsx
+
+├── App.css
+
+├── index.css
+
+└── main.jsx
+
+---
+
+## API Used
+
+Destination Data API:
+
+https://nxtwave-assessments-backend-nxtwave-media-static.s3-ap-south-1.amazonaws.com/topin_beta/media/content_loading/uploads/19e5009c-c751-4324-a3fe-3a29d46587f2_destinationData.json
+
+---
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Chandinipriya6/tropical-dashboard.git
+```
+
+Navigate to the project:
+
+```bash
+cd tropical-dashboard
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run locally:
+
+```bash
+npm run dev
+```
+
+---
+
+## Responsive Design
+
+The application is fully responsive and optimized for:
+
+* Mobile Devices
+* Tablets
+* Desktop Screens
+
+Implemented using CSS Flexbox, Grid, and Media Queries.
+
+---
+
+## Learning Outcomes
+
+This project demonstrates:
+
+* React Functional Components
+* React Hooks
+* API Integration
+* State Management
+* Conditional Rendering
+* Search Functionality
+* Responsive Web Design
+* Form Handling
+* Component Reusability
+
+---
+
+## Author
+
+Chandini Pasagada
+
+GitHub:
+https://github.com/Chandinipriya6
