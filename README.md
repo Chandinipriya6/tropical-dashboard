@@ -185,3 +185,6 @@ Chandini Pasagada
 
 GitHub:
 https://github.com/Chandinipriya6
+
+Deploy:
+https://tropical-dashboard-one.vercel.app
